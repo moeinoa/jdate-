@@ -1,0 +1,277 @@
+/* Jdate admin page. Generic .jdate-* classes (no brand prefix) so the plugin looks the same on every site. */
+.jdate-admin {
+    --jdate-accent: #2271b1;
+    --jdate-line: #dcdcde;
+    --jdate-soft: #f6f7f7;
+    --jdate-today: #d63638;
+}
+
+.jdate-card {
+    margin-block: 16px;
+    padding: 20px 24px;
+    background: #fff;
+    border: 1px solid var(--jdate-line);
+    border-radius: 8px;
+}
+
+.jdate-card__title {
+    margin-block: 0 16px;
+    font-size: 16px;
+}
+
+/* Builder: fields on the right, output on the left (RTL), one column on narrow screens */
+.jdate-builder {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    align-items: start;
+}
+
+.jdate-builder__fields {
+    display: grid;
+    gap: 16px;
+}
+
+.jdate-builder__out {
+    position: sticky;
+    top: 48px;
+    display: grid;
+    gap: 16px;
+    padding: 16px;
+    background: var(--jdate-soft);
+    border: 1px solid var(--jdate-line);
+    border-radius: 8px;
+}
+
+.jdate-field {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.jdate-field > legend,
+.jdate-field__label {
+    display: block;
+    margin-block-end: 6px;
+    font-weight: 600;
+}
+
+.jdate-field--inline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 16px;
+}
+
+.jdate-field--inline > legend {
+    margin: 0;
+}
+
+.jdate-choice {
+    display: block;
+    margin-block-end: 4px;
+}
+
+.jdate-field--inline .jdate-choice {
+    margin: 0;
+}
+
+.jdate-choice small {
+    color: #646970;
+}
+
+.jdate-row {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.jdate-input {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+}
+
+.jdate-input--num,
+.jdate-input--date {
+    width: 180px;
+}
+
+.jdate-input--format {
+    margin-block-start: 6px;
+}
+
+.jdate-out {
+    display: grid;
+    gap: 6px;
+}
+
+.jdate-out__label {
+    font-weight: 600;
+}
+
+.jdate-out__preview {
+    display: block;
+    padding: 12px 14px;
+    font-size: 18px;
+    background: #fff;
+    border: 1px solid var(--jdate-line);
+    border-radius: 6px;
+}
+
+.jdate-out__preview.is-invalid {
+    color: var(--jdate-today);
+}
+
+.jdate-out--save {
+    padding-block-start: 16px;
+    border-block-start: 1px solid var(--jdate-line);
+}
+
+.jdate-copy {
+    display: flex;
+    gap: 6px;
+}
+
+.jdate-copy__field {
+    flex: 1;
+    min-width: 0;
+    background: #fff;
+}
+
+/* Calendar */
+.jdate-cal {
+    width: 280px;
+    max-width: 100%;
+    margin-block-start: 8px;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid var(--jdate-line);
+    border-radius: 8px;
+}
+
+.jdate-cal__head {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-block-end: 8px;
+}
+
+.jdate-cal__month {
+    flex: 1;
+    min-width: 0;
+}
+
+.jdate-cal__year {
+    width: 76px;
+    text-align: center;
+}
+
+.jdate-cal__nav {
+    flex: none;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    font-size: 18px;
+    line-height: 1;
+    color: var(--jdate-accent);
+    background: var(--jdate-soft);
+    border: 1px solid var(--jdate-line);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.jdate-cal__names,
+.jdate-cal__grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px;
+    text-align: center;
+}
+
+.jdate-cal__names {
+    margin-block-end: 4px;
+    font-size: 12px;
+    color: #646970;
+}
+
+.jdate-cal__day {
+    aspect-ratio: 1;
+    padding: 0;
+    font: inherit;
+    color: #1d2327;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.jdate-cal__day:hover {
+    background: var(--jdate-soft);
+    border-color: var(--jdate-line);
+}
+
+.jdate-cal__day.is-today {
+    color: var(--jdate-today);
+    font-weight: 700;
+}
+
+.jdate-cal__day.is-selected {
+    color: #fff;
+    background: var(--jdate-accent);
+    border-color: var(--jdate-accent);
+}
+
+.jdate-cal__today {
+    margin-block-start: 8px;
+}
+
+/* Saved dates and help */
+.jdate-table td {
+    vertical-align: middle;
+}
+
+.jdate-table__actions {
+    display: flex;
+    gap: 6px;
+    justify-content: flex-end;
+}
+
+.jdate-table__actions form {
+    margin: 0;
+}
+
+.jdate-help {
+    margin-block-end: 12px;
+}
+
+.jdate-help summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.jdate-help .jdate-table {
+    margin-block: 8px;
+}
+
+/* Thin branded scrollbar for any scrolling area inside the page */
+.jdate-admin * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--jdate-accent) var(--jdate-line);
+}
+
+@media (max-width: 960px) {
+    .jdate-builder {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .jdate-builder__out {
+        position: static;
+    }
+}
+
+@media (max-width: 600px) {
+    .jdate-row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
